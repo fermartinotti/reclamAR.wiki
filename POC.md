@@ -3,6 +3,7 @@ Para la prueba de concepto se trata de crear un tipo de reclamo especifico compl
 
 # Precondiciones
 Se crea un usuario al levantar el servidor por primera vez que es el usuario que siempre va a estar logeado a la hora de crear el reclamo. Para realizar eso se creo un "SecurityService" Que simplemente devuelve un usuario logeado.
+Para simplificar el poc por el momento se usa una base de datos en memoria a forma de prueba.
 
 # Arquitectura 
 ### Servidor
