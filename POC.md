@@ -9,7 +9,7 @@ Se crea un usuario al levantar el servidor por primera vez que es el usuario que
 ![Diagrama de la arquitectura del servidor](https://github.com/fermartinotti/reclamAR/blob/master/frontend/src/assets/Arquitectura%20Servidor.png)
 
 # APIRest
-Se le pega a la API desde la siguiente URL: [link to apirest!](http://localhost:8080/api/rest)
+Se le pega a la API desde la siguiente URL: http://localhost:8080/api/rest
 Los metodos con los que cuenta la api son los siguientes
 
 ```java
