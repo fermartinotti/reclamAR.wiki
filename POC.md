@@ -5,8 +5,11 @@ Para la prueba de concepto se trata de crear un tipo de reclamo especifico compl
 Se crea un usuario al levantar el servidor por primera vez que es el usuario que siempre va a estar logeado a la hora de crear el reclamo. Para realizar eso se creo un "SecurityService" Que simplemente devuelve un usuario logeado.
 
 # Arquitectura 
-## Servidor
+### Servidor
 ![Diagrama de la arquitectura del servidor](https://github.com/fermartinotti/reclamAR/blob/master/frontend/src/assets/Arquitectura%20Servidor.png)
+### Cliente
+![Dieagrama de la arquitectura del cliente]
+(https://github.com/fermartinotti/reclamAR/blob/master/frontend/src/assets/Arquitectura%20Cliente.jpg)
 
 # APIRest
 Se le pega a la API desde la siguiente URL: http://localhost:8080/api/rest
