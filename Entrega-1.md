@@ -33,3 +33,4 @@ Se trato de generar el ciclo completo al generar un reclamo como usuario de la a
 ![dlg-error](https://github.com/fermartinotti/reclamAR/blob/master/frontend/src/assets/entrega%201/dlg%20error.png)
 
 ## UML
+![uml](https://github.com/fermartinotti/reclamAR/blob/master/frontend/src/assets/entrega%201/uml%202.png)
