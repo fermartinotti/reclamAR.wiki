@@ -1,5 +1,5 @@
 # Entrega 1
-Se trato de generar el ciclo completo al generar un reclamo como usuario de la aplicación ya logueado. Se desarrollaron las funcionalidades necesarios para poder generar cualquier tipo de reclamo por completo y obtener un feedback mínimo del mismo. 
+Se trató de generar el ciclo completo al generar un reclamo como usuario de la aplicación ya logueado. Se desarrollaron las funcionalidades necesarias para poder generar cualquier tipo de reclamo por completo y obtener un feedback mínimo del mismo. 
 
 ## Features
 
