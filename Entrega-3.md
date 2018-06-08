@@ -3,7 +3,7 @@ En esta entrega nos enfocamos a la seguridad del sitio. Solo los usuarios que es
 ## Features
 
 ### Features disponibles
-- Crear un reclamo de luminaria
+- Crear un reclamo
 - Ver un reclamo creado
 - Ver número de reclamo
 - Se agregan spinners para mejorar UX del usuario al crear los reclamos
