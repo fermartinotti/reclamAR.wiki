@@ -36,8 +36,8 @@ darle un seguimiento. Con respecto al usuario "Administrador", actualmente puede
 En el caso que se logue o registre como un usuario operador, va a tener las mismas funcionalidades que las anteriores entregas
 
 Si se loguean como Administrador, cuyo usuario y contraseña es:
-user: administrador@reclamar.com.ar
-pass: Reclamar1
+> user: administrador@reclamar.com.ar
+> pass: Reclamar1
 
 Lo que podrá hacer este usuario con privilegios será:
 
