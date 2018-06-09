@@ -1,5 +1,5 @@
-En esta entrega no enfocamos a terminar lo que nos quedó pendiente de la entrega 3 (logueo usuario/administrador), y en dividir las funcionalidades. El usuario "Operador", va a poder ingresar su reclamo y van a poder
-darle un seguimiento. Con respecto al usuario "Administrador", actualmente puede ver todos los reclamos informados en el sistema y crear cuadrillas.
+En esta entrega nos enfocamos a terminar lo que nos quedó pendiente de la entrega 3 (logueo usuario/administrador), y en dividir las funcionalidades. El usuario "Operador", va a poder ingresar su reclamo y van a poder
+darle un seguimiento. Con respecto al usuario "Administrador", actualmente puede ver todos los reclamos informados en el sistema, crear cuadrillas, etc.
 
 ## Features
 
