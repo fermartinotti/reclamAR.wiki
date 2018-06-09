@@ -23,12 +23,17 @@ darle un seguimiento. Con respecto al usuario "Administrador", actualmente puede
 
 - Bloqueo de rutas dependiendo de los roles que tenga el usuario
 - Enviar alertas por email cada vez que el reclamo cambia de estado
-- El administrador puede crear cuadrillas y/o recursos varios
-- El administrador puede ver todas las cuadrillas disponibles
+- El administrador puede: 
+1. Crear cuadrillas y/o recursos varios
+2. Puede ver todas las cuadrillas creadas
+3. Puede asignar una cuadrilla a un reclamo (solo backend)
+4. Puede dar por concluido un reclamo (solo backend)
 
 ### Features Pendientes
 
->> LOS VOY A ESPECIFICAR A ÚLTIMO MOMENTO
+- Hacer la vista de la asignación de cuadrilla
+- Hacer la vista de la conclusión del reclamo
+- Mejorar la vista de crear cuadrilla
 
 ## Casos de uso
 ### Ingresar a la app y loguearse.
