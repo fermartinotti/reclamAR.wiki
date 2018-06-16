@@ -50,7 +50,7 @@ Lo que podrá hacer este usuario con privilegios será:
 los reclamos creados en el sistema
 
 - Panel de Administrador. Esta opción se encuentra a la derecha de "Ver todos los reclamos", si seleccionamos esta opción se podrán 
-crear cuadrillas, en las que se podrán especificar un nombre y la cantidad de trabajadores que va a tener la mism
+crear cuadrillas, en las que se podrán especificar un nombre y la cantidad de trabajadores que va a tener la misma.
 
 
 ### Diagrama de casos de uso
