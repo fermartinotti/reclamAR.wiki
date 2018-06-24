@@ -17,6 +17,7 @@ Adicionalmente se le da la opcion al cliente de Re-abrir el reclamo si asi lo de
 - Bloqueo de rutas dependiendo de los roles que tenga el usuario
 - Enviar alertas por e-mail cada vez que el reclamo cambia de estado
 - Se puede re-abrir un reclamo
+
 - El administrador puede: 
 1. Crear cuadrillas
 2. Puede ver todas las cuadrillas creadas
