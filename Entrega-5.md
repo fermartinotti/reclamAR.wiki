@@ -49,11 +49,27 @@ Si se loguean como Administrador, cuyo usuario y contraseña es:
 
 Se le suman las siguientes funcionalidades:
 
-- Asignar reclamo a cuadrilla
+- Asignar reclamo a cuadrilla: Para hacer esto se debe crear una cuadrilla, y luego ingresar a la misma como muestra la siguiente imagen:
 
-- Finalizar reclamo
+![](https://github.com/fermartinotti/reclamAR/blob/master/frontend/src/assets/entrega%205/seleccionar%20cuadrilla.png)
 
-- Borrar cuadrilla
+Una vez dentro de la cuadrilla, se debe seleccionar la fecha tentativa de resolución del reclamo y posteriormente seleccionar el reclamo que se desea solucionar (botón asignar, como muestra la imagen).
+
+![](https://github.com/fermartinotti/reclamAR/blob/master/frontend/src/assets/entrega%205/seleccionar%20fecha.png)
+
+- Finalizar reclamo: Para finalizar el reclamo, basta con solo presionar el botón "Finalizar" que se encuentra al lado derecho del reclamo que se encuentra en la sección "Reclamos asignados"
+
+- Borrar cuadrilla: Para borrar la cuadrilla, se debe seleccionar el botón que se encuentra en el ángulo inferior derecho que dice "Eliminar cuadrilla". Para que esta acción se pueda llevar a cabo, la cuadrilla no tiene que tener reclamos asignados
+
+![](https://github.com/fermartinotti/reclamAR/blob/master/frontend/src/assets/entrega%205/todo.PNG)
+
+
+- Reabrir reclamo: Esta opción se encuentra dentro de la solapa "Ver mis reclamos", ingresando al reclamo que se quiere reabrir. Para ello, debe seleccionar el motivo por el cual se reabre el reclamo y posteriormente seleccionar el botón "re abrir"
+
+![](https://github.com/fermartinotti/reclamAR/blob/master/frontend/src/assets/entrega%205/reabrir%20reclamo.PNG)
+
+
+
 
 
 
