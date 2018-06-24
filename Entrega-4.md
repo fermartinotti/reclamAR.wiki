@@ -5,7 +5,7 @@ darle un seguimiento. Con respecto al usuario "Administrador", actualmente puede
 
 ### Features disponibles
 
-- Crear un reclamo de luminaria
+- Crear un reclamo
 - Ver un reclamo creado
 - Ver número de reclamo
 - Se agregan spinners para mejorar UX del usuario al crear los reclamos
