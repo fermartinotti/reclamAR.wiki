@@ -3,32 +3,57 @@ Adicionalmente se le da la opcion al cliente de Re-abrir el reclamo si asi lo de
 
 ### Features disponibles
 
-- Crear un reclamo de luminaria
+- Crear un reclamo
 - Ver un reclamo creado
 - Ver número de reclamo
 - Validaciones en todos los formularios
 - Buscar reclamo por número de reclamo
 - Ver mis reclamos
-- Ver todos los reclamos del barrio (No solo los del usuario). Se distingue cada reclamo con un icono diferente.
+- Ver todos los reclamos cargados en el sistema (No solo los del usuario). Se distingue cada reclamo con un icono diferente.
 - Sign up y Logueo (auth0) (logeo automático con gmail, sign up y logeo con cualquier otra cuenta y contraseña)
 - Restricción de rutas para usuarios registrados
 - Seguridad en rutas de la API con envío de token. (spring security)
 - Se generan los logs de un estado de un reclamo
 - Bloqueo de rutas dependiendo de los roles que tenga el usuario
-- Enviar alertas por email cada vez que el reclamo cambia de estado
+- Enviar alertas por e-mail cada vez que el reclamo cambia de estado
+- Se puede re-abrir un reclamo
 - El administrador puede: 
-1. Crear cuadrillas y/o recursos varios
+1. Crear cuadrillas
 2. Puede ver todas las cuadrillas creadas
-3. Puede asignar una cuadrilla a un reclamo (solo backend)
-4. Puede dar por concluido un reclamo (solo backend)
+3. Puede buscar las cuadrillas por dirección
+4. Puede asignar una cuadrilla a un reclamo
+5. Puede dar por concluido un reclamo
+6. Puede eliminar una cuadrilla (solo lo puede hacer si la cuadrilla NO está asignada a un reclamo)
 
 ### Features Nuevos
+- Asignar una cuadrilla a un reclamo
+- Finalizar un reclamo (Usuario Admin)
+- Borrar una cuadrilla (solo lo puede hacer si la cuadrilla NO está asignada a un reclamo) <Usuario Admin>
 - Ver estado por los que pasa el reclamo.
-- Re-abrir un reclamo.
+- Re-abrir un reclamo
+- Calificar sitio (solo backend)
 
-Administrador:
-- Crear y eliminar cuadrillas
-- Buscar y asignar reclamos a las cuadrillas para ser resueltos.
-- Finalizar un reclamo que tenia asignado una cuadrilla.
+### Features Pendientes
+
+- Calificar la resolución de un reclamo (Frontend)
+
+## Casos de uso
+
+### Ingresar a la app y loguearse.
+
+En el caso que se logue o registre como un usuario operador, va a tener las mismas funcionalidades que las anteriores entregas, a la que se le suma la opción de "reabrir reclamo". Esta opción se encuentra, seleccionando el reclamo, que ya se encuentra finalizado, en la solapa "Mis reclamos". Se debe ingresar el motivo por el cual se reabre dicho reclamo y presionar el botón de reabrir.
+
+Si se loguean como Administrador, cuyo usuario y contraseña es:
+- user: administrador@reclamar.com.ar
+- pass: Reclamar1
+
+Se le suman las siguientes funcionalidades:
+
+- Asignar reclamo a cuadrilla
+
+- Finalizar reclamo
+
+- Borrar cuadrilla
+
 
 
