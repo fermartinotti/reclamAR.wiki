@@ -2,13 +2,6 @@ Se trató de solucionar todos los issues con los que contaba el sistema. Tambié
 
 ## Features
 
-### Features disponibles
-- Crear un reclamo de luminaria
-- Ver un reclamo creado
-- Ver número de reclamo
-- Se agregan spinners para mejorar UX del usuario al crear los reclamos
-- validaciones en todos los formularios
-
 ### Features Modificados
 - Crear diferentes tipos de reclamos:
    - Luminaria
