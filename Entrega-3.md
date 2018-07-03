@@ -2,16 +2,6 @@ En esta entrega nos enfocamos a la seguridad del sitio. Solo los usuarios que es
 
 ## Features
 
-### Features disponibles
-- Crear un reclamo
-- Ver un reclamo creado
-- Ver número de reclamo
-- Se agregan spinners para mejorar UX del usuario al crear los reclamos
-- validaciones en todos los formularios
-- Buscar reclamo por número de reclamo
-- Ver mis reclamos
-- Ver todos los reclamos del barrio (No solo los del usuario). Se distingue cada reclamo con un icono diferente.
-
 ### Features Nuevos
 - Sign up y Logueo (auth0):
 - Logeo automático con gmail
