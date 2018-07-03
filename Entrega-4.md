@@ -3,22 +3,6 @@ darle un seguimiento. Con respecto al usuario "Administrador", actualmente puede
 
 ## Features
 
-### Features disponibles
-
-- Crear un reclamo
-- Ver un reclamo creado
-- Ver número de reclamo
-- Se agregan spinners para mejorar UX del usuario al crear los reclamos
-- Validaciones en todos los formularios
-- Buscar reclamo por número de reclamo
-- Ver mis reclamos
-- Ver todos los reclamos del barrio (No solo los del usuario). Se distingue cada reclamo con un icono diferente.
-- Sign up y Logueo (auth0) (logeo automático con gmail, sign up y logeo con cualquier otra cuenta y contraseña)
-- Restricción de rutas para usuarios registrados
-- Seguridad en rutas de la API con envío de token. (spring security)
-- Se generan los logs de un estado de un reclamo
-
-
 ### Features Nuevos
 
 - Bloqueo de rutas dependiendo de los roles que tenga el usuario
