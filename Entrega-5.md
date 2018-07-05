@@ -46,8 +46,8 @@ Una vez dentro de la cuadrilla, se debe seleccionar la fecha tentativa de resolu
 
 ![](https://github.com/fermartinotti/reclamAR/blob/master/frontend/src/assets/entrega%205/reabrir%20reclamo.PNG)
 
-
-
+## Diagrama de Casos de uso
+![casos de uso](https://github.com/fermartinotti/reclamAR/blob/master/frontend/src/assets/caso%20de%20uso%20entrega%205.png)
 
 
 
