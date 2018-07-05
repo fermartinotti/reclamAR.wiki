@@ -42,6 +42,6 @@ crear cuadrillas, en las que se podrán especificar un nombre y la cantidad de t
 
 >> Se va a ver cdo mergiemos a master
 
-(https://github.com/fermartinotti/reclamAR/blob/master/frontend/src/assets/entrega%204/caso%20de%20uso%20entrega%204.png)
+![casos de uso](https://github.com/fermartinotti/reclamAR/blob/master/frontend/src/assets/caso%20de%20uso%20entrega%204.png)
 
 
